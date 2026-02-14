@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Router",
+    "url": "http://192.168.1.1",
+    "description": "Main network gateway admin panel",
+    "category": "Network"
+  },
+  {
+    "name": "Pi-hole",
+    "url": "http://192.168.1.5/admin",
+    "description": "Network-wide ad blocking",
+    "category": "Network"
+  },
+  {
+    "name": "Plex",
+    "url": "http://192.168.1.10:32400",
+    "description": "Media streaming server",
+    "category": "Media"
+  }
+]
